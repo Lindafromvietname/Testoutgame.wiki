@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang=en>
+<head>
+<style>
+   p{
+    font-family:"courier"
+    font-colour:"solid black"
+    font-size:"5px"
+    }
+</style>
+<body>
+<script>
+    alert(welcome to my game!)
+</script>
